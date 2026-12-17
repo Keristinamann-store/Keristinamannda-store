@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KERISTINAMANNS STORE</title>
+
+<!-- BOOTSTRAP 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- GOOGLE FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --pink: #dda4c0;
+    --pink-dark: #bd789b;
+    --lavender: #b9a5d5;
+    --purple: #765b87;
+    --cream: #fff8fa;
+    --light: #f7eaf2;
+    --text: #493b4b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+}
+
+/* NAVBAR */
+.navbar {
+    background: white;
+    padding: 16px 0;
+    box-shadow: 0 3px 15px rgba(100,50,90,.08);
+}
+
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--purple);
+}
+
+.nav-link {
+    color: var(--text);
+    font-size: 13px;
+    margin: 0 8px;
+}
+
+.nav-link:hover {
+    color: var(--pink-dark);
+}
+
+.cart-button {
+    background: var(--purple);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 9px 18px;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(120deg,#f7e5ee,#eee7f8);
+    padding: 75px 0;
+}
+
+.hero-label {
+    color: var(--pink-dark);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display',serif;
+    font-size: 46px;
+    font-weight: 700;
+    color: var(--purple);
+    line-height: 1.3;
+    margin-top: 15px;
+}
+
+.hero p {
+    color: #756879;
+    line-height: 1.9;
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+.hero img {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 90px 20px 90px 20px;
+    box-shadow: 12px 12px 0 #d9c9e9;
+}
+
+.main-btn {
+    display: inline-block;
+    background: var(--purple);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    border: none;
+    font-size: 13px;
+}
+
+.main-btn:hover {
+    background: var(--pink-dark);
+    color: white;
+}
+
+/* SECTION */
+.section-title {
+    font-family: 'Playfair Display',serif;
+    color: var(--purple);
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.section-desc {
+    color: #998b9c;
+    font-size: 13px;
+    margin-bottom: 35px;
+}
+
+/* KATEGORI */
+.category-card {
+    background: white;
+    border-radius: 18px;
+    padding: 25px 10px;
+    text-align: center;
+    border: 1px solid #f1e3eb;
+    transition: .3s;
+}
+
+.category-card:hover {
+    transform: translateY(-6px);
+    background: #f5eaf3;
+}
+
+.category-icon {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.category-card h6 {
+    font-size: 13px;
+    color: var(--purple);
+    font-weight: 600;
+    margin: 0;
+}
+
+/* PRODUK */
+.product-card {
+    background: white;
+    border-radius: 17px;
+    overflow: hidden;
+    height: 100%;
+    border: 1px solid #f0e5ed;
+    box-shadow: 0 4px 15px rgba(100,50,90,.05);
+    transition: .3s;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(100,50,90,.12);
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 16px;
+}
+
+.product-info h6 {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 12px 0 7px;
+}
+
+.price {
+    color: var(--pink-dark);
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.old-price {
+    color: #aaa;
+    text-decoration: line-through;
+    font-size: 11px;
+}
+
+.product-badge {
+    background: #f3e5f1;
+    color: var(--purple);
+    border-radius: 20px;
+    padding: 5px 10px;
+    font-size: 10px;
+}
+
+.buy-btn {
+    width: 100%;
+    border: none;
+    border-radius: 25px;
+    padding: 9px;
+    background: var(--pink);
+    color: white;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.buy-btn:hover {
+    background: var(--purple);
+}
+
+/* PROMO */
+.promo {
+    background: linear-gradient(120deg,#d9b0c8,#b8a5d5);
+    border-radius: 25px;
+    padding: 55px 25px;
+    text-align: center;
+    color: white;
+}
+
+.promo h2 {
+    font-family: 'Playfair Display',serif;
+    font-size: 35px;
+    font-weight: 700;
+}
+
+.promo p {
+    font-size: 14px;
+    margin: 15px 0 25px;
+}
+
+.promo .main-btn {
+    background: white;
+    color: var(--purple);
+}
+
+/* ABOUT */
+.about-img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.about-text {
+    color: #827585;
+    line-height: 2;
+    font-size: 13px;
+}
+
+/* LAYANAN */
+.service-card {
+    background: white;
+    padding: 22px 10px;
+    text-align: center;
+    border-radius: 15px;
+    border: 1px solid #f1e3eb;
+    height: 100%;
+}
+
+.service-card .icon {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.service-card h6 {
+    color: var(--purple);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.service-card p {
+    color: #998b9c;
+    font-size: 11px;
+}
+
+/* FOOTER */
+footer {
+    background: #715b7d;
+    color: white;
+    padding: 45px 0 20px;
+}
+
+footer h5 {
+    font-family: 'Playfair Display',serif;
+    font-size: 21px;
+    margin-bottom: 17px;
+}
+
+footer p, footer a {
+    color: #f1e9f3;
+    font-size: 12px;
+    line-height: 2;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: white;
+}
+
+.copyright {
+    border-top: 1px solid #9885a2;
+    padding-top: 18px;
+    margin-top: 25px;
+    text-align: center;
+    font-size: 11px;
+}
+
+/* RESPONSIVE HP */
+@media(max-width:768px) {
+    .hero {
+        padding: 45px 0;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero img {
+        height: 260px;
+        margin-top: 35px;
+        border-radius: 55px 15px;
+    }
+
+    .product-card img {
+        height: 160px;
+    }
+
+    .product-info {
+        padding: 11px;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg sticky-top">
+<div class="container">
+
+<a class="navbar-brand" href="#home">
+KERISTINAMANNS.
+</a>
+
+<button class="navbar-toggler" type="button"
+data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav mx-auto">
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#kategori">Kategori</a></li>
+<li class="nav-item"><a class="nav-link" href="#produk">Produk</a></li>
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+</ul>
+
+<button class="cart-button">
+🛍 Keranjang (<span id="cart-count">0</span>)
+</button>
+
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="container">
+<div class="row align-items-center">
+
+<div class="col-md-6">
+
+<div class="hero-label">
+✨ YOUR STYLE, YOUR STORY
+</div>
+
+<h1>Find Your Style, Find Your Happiness.</h1>
+
+<p>
+Selamat datang di Keristinamann Store!
+Temukan berbagai pilihan fashion dan aksesoris
+menarik untuk melengkapi penampilanmu.
+Belanja mudah dengan harga bersahabat.
+</p>
+
+<a href="#produk" class="main-btn">
+Explore Collection →
+</a>
+
+</div>
+
+<div class="col-md-6">
+<img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900"
+alt="Koleksi Fashion">
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- KATEGORI -->
+<section class="py-5" id="kategori">
+<div class="container">
+
+<div class="text-center">
+<h2 class="section-title">Shop By Category</h2>
+<p class="section-desc">Temukan berbagai kategori favoritmu</p>
+</div>
+
+<div class="row g-3">
+
+<div class="col-6 col-md-3">
+<div class="category-card">
+<div class="category-icon">👗</div>
+<h6>Fashion</h6>
+</div>
+</div>
+
+<div class="col-6 col-md-3">
+<div class="category-card">
+<div class="category-icon">👜</div>
+<h6>Bags</h6>
+</div>
+</div>
+
+<div class="col-6 col-md-3">
+<div class="category-card">
+<div class="category-icon">👟</div>
+<h6>Shoes</h6>
+</div>
+</div>
+
+<div class="col-6 col-md-3">
+<div class="category-card">
+<div class="category-icon">💍</div>
+<h6>Accessories</h6>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PRODUK -->
+<section class="py-5" id="produk">
+<div class="container">
+
+<div class="text-center">
+<h2 class="section-title">Our Best Collection</h2>
+<p class="section-desc">Pilihan produk terbaik untuk penampilanmu</p>
+</div>
+
+<div class="row g-4">
+
+<!-- PRODUK 1 -->
+<div class="col-6 col-md-4 col-lg-3">
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=600" alt="Blouse">
+<div class="product-info">
+<span class="product-badge">Best Seller</span>
+<h6>Elegant Blouse</h6>
+<div class="price">Rp129.000</div>
+<span class="old-price">Rp159.000</span>
+<button class="buy-btn" onclick="addCart('Elegant Blouse')">+ Add to Cart</button>
+</div>
+</div>
+</div>
+
+<!-- PRODUK 2 -->
+<div class="col-6 col-md-4 col-lg-3">
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600" alt="Handbag">
+<div class="product-info">
+<span class="product-badge">New Arrival</span>
+<h6>Classic Handbag</h6>
+<div class="price">Rp185.000</div>
+<span class="old-price">Rp220.000</span>
+<button class="buy-btn" onclick="addCart('Classic Handbag')">+ Add to Cart</button>
+</div>
+</div>
+</div>
+
+<!-- PRODUK 3 -->
+<div class="col-6 col-md-4 col-lg-3">
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600" alt="Heels">
+<div class="product-info">
+<span class="product-badge">Popular</span>
+<h6>Sweet Heels</h6>
+<div class="price">Rp210.000</div>
+<span class="old-price">Rp250.000</span>
+<button class="buy-btn" onclick="addCart('Sweet Heels')">+ Add to Cart</button>
+</div>
+</div>
+</div>
+
+<!-- PRODUK 4 -->
+<div class="col-6 col-md-4 col-lg-3">
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=600" alt="Aksesoris">
+<div class="product-info">
+<span class="product-badge">Limited</span>
+<h6>Gold Accessories</h6>
+<div class="price">Rp89.000</div>
+<span class="old-price">Rp110.000</span>
+<button class="buy-btn" onclick="addCart('Gold Accessories')">+ Add to Cart</button>
+</div>
+</div>
+</div>
+
+<!-- PRODUK 5 -->
+<div class="col-6 col-md-4 col-lg-3">
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600" alt="Dress">
+<div class="product-info">
+<span class="product-badge">Favorite</span>
+<h6>Simple Dress</h6>
+<div class="price">Rp175.000</div>
+<span class="old-price">Rp200.000</span>
+<button class="buy-btn" onclick="addCart('Simple Dress')">+ Add to Cart</button>
+</div>
+</div>
+</div>
+
+<!-- PRODUK 6 -->
+<div class="col-6 col-md-4 col-lg-3">
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600" alt="Sneakers">
+<div class="product-info">
+<span class="product-badge">Trending</span>
+<h6>Casual Sneakers</h6>
+<div class="price">Rp245.000</div>
+<span class="old-price">Rp280.000</span>
+<button class="buy-btn" onclick="addCart('Casual Sneakers')">+ Add to Cart</button>
+</div>
+</div>
+</div>
+
+<!-- PRODUK 7 -->
+<div class="col-6 col-md-4 col-lg-3">
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="Jam Tangan">
+<div class="product-info">
+<span class="product-badge">New</span>
+<h6>Classic Watch</h6>
+<div class="price">Rp199.000</div>
+<span class="old-price">Rp230.000</span>
+<button class="buy-btn" onclick="addCart('Classic Watch')">+ Add to Cart</button>
+</div>
+</div>
+</div>
+
+<!-- PRODUK 8 -->
+<div class="col-6 col-md-4 col-lg-3">
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600" alt="Outfit">
+<div class="product-info">
+<span class="product-badge">Special</span>
+<h6>Daily Outfit</h6>
+<div class="price">Rp159.000</div>
+<span class="old-price">Rp189.000</span>
+<button class="buy-btn" onclick="addCart('Daily Outfit')">+ Add to Cart</button>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PROMO -->
+<section class="py-5">
+<div class="container">
+<div class="promo">
+
+<h2>Special Beauty Sale!</h2>
+
+<p>
+Saatnya tampil lebih percaya diri dengan koleksi favoritmu.
+Nikmati promo spesial hingga 30% untuk produk pilihan!
+</p>
+
+<a href="#produk" class="main-btn">Shop Now →</a>
+
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="py-5" id="about">
+<div class="container">
+<div class="row align-items-center g-4">
+
+<div class="col-md-5">
+<img class="about-img"
+src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800"
+alt="Fashion Store">
+</div>
+
+<div class="col-md-7">
+<h2 class="section-title">About Our Store</h2>
+
+<p class="about-text">
+Keristinamann Store merupakan toko online yang menyediakan
+berbagai pilihan fashion, tas, sepatu, dan aksesoris
+dengan desain menarik dan harga yang terjangkau.
+</p>
+
+<p class="about-text">
+Kami percaya bahwa setiap orang memiliki gaya tersendiri.
+Karena itu, kami hadir untuk membantu pelanggan menemukan
+produk yang sesuai dengan kebutuhan dan kepribadian mereka.
+</p>
+
+<p class="about-text">
+Terima kasih telah memilih Keristinamann Store
+sebagai tempat berbelanja favoritmu.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- KEUNGGULAN -->
+<section class="py-5">
+<div class="container">
+
+<div class="text-center">
+<h2 class="section-title">Why Shop With Us?</h2>
+<p class="section-desc">Kenyamanan pelanggan adalah prioritas kami</p>
+</div>
+
+<div class="row g-3">
+
+<div class="col-6 col-md-4">
+<div class="service-card">
+<div class="icon">🚚</div>
+<h6>Fast Delivery</h6>
+<p>Pengiriman cepat dan aman.</p>
+</div>
+</div>
+
+<div class="col-6 col-md-4">
+<div class="service-card">
+<div class="icon">💳</div>
+<h6>Secure Payment</h6>
+<p>Transaksi lebih nyaman.</p>
+</div>
+</div>
+
+<div class="col-12 col-md-4">
+<div class="service-card">
+<div class="icon">💗</div>
+<h6>Best Quality</h6>
+<p>Produk pilihan berkualitas.</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer id="kontak">
+<div class="container">
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<h5>KERISTINAMANNS STORE.</h5>
+<p>
+Find Your Style, Find Your Happiness.
+Temukan gaya terbaikmu bersama kami.
+</p>
+</div>
+
+<div class="col-md-4">
+<h5>Quick Links</h5>
+<p><a href="#home">Home</a></p>
+<p><a href="#kategori">Kategori</a></p>
+<p><a href="#produk">Produk</a></p>
+<p><a href="#about">About Us</a></p>
+</div>
+
+<div class="col-md-4">
+<h5>Contact Us</h5>
+<p>📍 Medan, Indonesia</p>
+<p>📧 keristinamannstore@gmail.com</p>
+<p>📱 0812-3456-7890</p>
+<p>Instagram: @keristinamannstore</p>
+</div>
+
+</div>
+
+<div class="copyright">
+&copy; 2026 Keristinamann Store. All Rights Reserved.
+</div>
+
+</div>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+let cart = 0;
+
+function addCart(productName) {
+    cart++;
+
+    document.getElementById("cart-count").innerText = cart;
+
+    alert(productName + " berhasil ditambahkan ke keranjang!");
+}
+</script>
+
+<!-- BOOTSTRAP JAVASCRIPT -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
